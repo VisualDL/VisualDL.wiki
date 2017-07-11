@@ -2,6 +2,7 @@
 ## 常规训练信息概览
 - Train/Test error plot
 - 准确率曲线
+- 网络配置可视化(layer/op)
 - 任意 tensor 可视化
 
 ## 典型案例
