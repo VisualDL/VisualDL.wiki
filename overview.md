@@ -2,7 +2,6 @@
 ## 常规训练信息概览
 - Train/Test error plot
 - 准确率曲线
-https://user-images.githubusercontent.com/3048612/28067408-c6b1110e-6673-11e7-9040-d0c6cc2ddc3b.png![准确率](https://user-images.githubusercontent.com/3048612/28067408-c6b1110e-6673-11e7-9040-d0c6cc2ddc3b.png)
 - 网络配置可视化(layer/op)
 - 任意 tensor 可视化
 
