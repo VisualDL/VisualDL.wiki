@@ -1,1 +1,1 @@
-Welcome to the VisualDL wiki!
+[Warm Up!](https://github.com/VisualDL/VisualDL/wiki/Warm-Up!)
