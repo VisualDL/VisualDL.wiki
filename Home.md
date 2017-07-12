@@ -1,1 +1,1 @@
-[Warm Up!](https://github.com/VisualDL/VisualDL/wiki/Warm-Up)
+[Warm Up](https://github.com/VisualDL/VisualDL/wiki/Warm-Up)
