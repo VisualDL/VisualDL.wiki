@@ -37,11 +37,21 @@
 
 ![text](https://cloud.githubusercontent.com/assets/18069263/26475951/2030a548-41f6-11e7-8898-ca7ac12aa137.png "text")
 
-## 数据抽象
-`scalar, images, audio, histogram, graph, run_metadata` 各代表一种数据类型，
-TF通过 `tf.summary.FileWriter` 写入文件，TB解析文件获得数据。
+## 数据抽象及计算方法
 
-## 计算方法
+后端代码在 https://github.com/tensorflow/tensorboard/blob/master/tensorboard/backend
+
+`scalar, images, audio, histogram, graph, run_metadata` 各代表一种数据类型，并关联到一种解析方法。
+
+TF通过 `tf.summary.FileWriter` 用统一的protobuf格式写入event文件，TB解析文件获得数据。
+
+具体执行流程:
+
+- tensorflow 的 `op.summary` 会把每个时间步的相关的summary信息增量写入到 `logdir` 下
+- tensorboard 的 `backend` 会扫描 `logdir` 新增信息，解析出不同的数据类型，追加到不同的队列中
+- tensorboard 将不同队列中的信息转换成JSON，提供给前台使用
+
+其中需要注意的难点： **前台和后台都是增量更新**
 
 ## 参考文献
 1. [tensorboard](https://github.com/tensorflow/tensorboard)
