@@ -49,6 +49,7 @@ TF通过 `tf.summary.FileWriter` 用统一的protobuf格式写入event文件，T
 
 - tensorflow 的 `op.summary` 会把每个时间步的相关的summary信息增量写入到 `logdir` 下
 - tensorboard 的 `backend` 会扫描 `logdir` 新增信息，解析出不同的数据类型，追加到不同的队列中
+- 使用蓄水池抽样压缩需要分析的数据量
 - tensorboard 将不同队列中的信息转换成JSON，提供给前台使用
 
 其中需要注意的难点： **前台和后台都是增量更新**
